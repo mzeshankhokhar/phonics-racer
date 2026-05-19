@@ -1,0 +1,72 @@
+# ─── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Expo ─────────────────────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# ─── Native build output ──────────────────────────────────────────────────────
+# Uncomment if you eject to bare workflow:
+# android/
+# ios/
+
+# ─── Build artefacts ──────────────────────────────────────────────────────────
+*.jsbundle
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ─── Signing keys & secrets ───────────────────────────────────────────────────
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.jks
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+!.env.example
+
+# ─── EAS ──────────────────────────────────────────────────────────────────────
+.easignore
+
+# ─── Metro bundler ────────────────────────────────────────────────────────────
+.metro-health-check*
+
+# ─── OS artefacts ─────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/extensions.json
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ─── TypeScript ───────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── Test coverage ────────────────────────────────────────────────────────────
+coverage/
